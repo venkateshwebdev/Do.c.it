@@ -16,7 +16,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Brand } from './brand';
 import { useCommands } from './commands';
 import { CountdownSection, useCountdowns } from './countdowns';
-import { Icon, ICON_METRICS } from './icon';
+import { GLASS_BAR_GAP, GLASS_BAR_HEIGHT, GlassTabBar } from './glass-tab-bar';
+import { Icon } from './icon';
 import { CompactPageHeadingContext, type PageHeading } from './page-heading';
 import { RADIUS } from './radius';
 import { IconButton, T, useTheme } from './ui';
@@ -114,7 +115,13 @@ export function AppShell({
       : currentHeading?.subtitle;
   const { width } = useWindowDimensions();
   const desktop = Platform.OS === 'web' && width >= 1100;
+  const mobileWeb = Platform.OS === 'web' && !desktop;
   const insets = useSafeAreaInsets();
+  // The floating glass bar overlays content, so scrollable pages and the
+  // timer reserve its height plus its offset from the bottom edge.
+  const barBottom = Math.max(insets.bottom, GLASS_BAR_GAP);
+  const barSpace = mobileWeb ? barBottom + GLASS_BAR_HEIGHT + GLASS_BAR_GAP : 0;
+  const timerSpace = mobileWeb && state.timer ? 64 : 0;
   const { openLog, openSearch } = useCommands();
   const openCountdowns = useCountdowns();
   const nav = tabBarItems(state.navigation.tabs, state.trackers);
@@ -282,7 +289,8 @@ export function AppShell({
                   minHeight: 0,
                   paddingHorizontal: desktop ? 32 : 20,
                   paddingTop: 6,
-                  paddingBottom: 16 + (detail && Platform.OS !== 'web' ? insets.bottom : 0),
+                  paddingBottom:
+                    16 + barSpace + timerSpace + (detail && Platform.OS !== 'web' ? insets.bottom : 0),
                   maxWidth: 1200,
                   width: '100%',
                   alignSelf: 'center',
@@ -298,7 +306,8 @@ export function AppShell({
                 contentContainerStyle={{
                   padding: desktop ? 32 : 20,
                   paddingTop: 6,
-                  paddingBottom: 28 + (detail && Platform.OS !== 'web' ? insets.bottom : 0),
+                  paddingBottom:
+                    28 + barSpace + timerSpace + (detail && Platform.OS !== 'web' ? insets.bottom : 0),
                   maxWidth: 1200,
                   width: '100%',
                   alignSelf: 'center',
@@ -312,47 +321,40 @@ export function AppShell({
               </ScrollView>
             )}
           </CompactPageHeadingContext.Provider>
-          {!!state.timer && <TimerPill />}
-          {!desktop && Platform.OS === 'web' && (
-            <View
-              style={{
-                flexDirection: 'row',
-                paddingTop: 8,
-                paddingBottom: Math.max(insets.bottom, 10),
-                backgroundColor: C.surface,
-                borderTopWidth: 1,
-                borderColor: C.line,
-              }}
-            >
-              {nav.map((n) => (
-                <Pressable
-                  key={n.target}
-                  onPress={() => (n.target === 'log' ? openLog() : navigate(n.path))}
-                  accessibilityRole={n.target === 'log' ? 'button' : 'tab'}
-                  accessibilityState={{ selected: path === n.path }}
-                  accessibilityLabel={n.label}
-                  style={{ flex: 1, minWidth: 0, alignItems: 'center', gap: 4, paddingVertical: 4 }}
+          {!!state.timer &&
+            (mobileWeb ? (
+              <View
+                style={{
+                  position: 'absolute',
+                  left: 20,
+                  right: 20,
+                  bottom: barSpace,
+                  alignItems: 'center',
+                }}
+              >
+                <View
+                  style={{
+                    width: '100%',
+                    maxWidth: 440,
+                    borderRadius: RADIUS.control,
+                    overflow: 'hidden',
+                    borderWidth: 1,
+                    borderColor: C.line,
+                  }}
                 >
-                  <View
-                    style={{
-                      paddingHorizontal: 16,
-                      paddingVertical: 5,
-                      borderRadius: 16,
-                      backgroundColor: path === n.path ? C.redSoft : 'transparent',
-                    }}
-                  >
-                    <Icon
-                      name={n.icon}
-                      color={path === n.path ? C.red : C.muted}
-                      size={ICON_METRICS.tabSize}
-                    />
-                  </View>
-                  <T size={10} color={path === n.path ? C.red : C.muted} weight="600" lines={1}>
-                    {n.label}
-                  </T>
-                </Pressable>
-              ))}
-            </View>
+                  <TimerPill />
+                </View>
+              </View>
+            ) : (
+              <TimerPill />
+            ))}
+          {mobileWeb && (
+            <GlassTabBar
+              items={nav}
+              path={path}
+              bottomInset={insets.bottom}
+              onSelect={(n) => (n.target === 'log' ? openLog() : navigate(n.path))}
+            />
           )}
         </View>
         {!!toast && (
@@ -360,7 +362,7 @@ export function AppShell({
             pointerEvents="none"
             style={{
               position: 'absolute',
-              bottom: Platform.OS === 'web' && !desktop ? 94 : 24,
+              bottom: mobileWeb ? barSpace + timerSpace + 8 : 24,
               left: desktop ? 230 : 20,
               right: 20,
               alignItems: 'center',
