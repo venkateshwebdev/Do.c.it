@@ -43,4 +43,20 @@ textarea:focus {
   border-radius: 0;
 }
 
-@media (prefers-color-scheme: dark) { html, body, #root { background: #0c0c0e; } ::-webkit-scrollbar-thumb { background: #36363e; } }
+@media (prefers-color-scheme: dark) {
+  html,
+  body,
+  #root {
+    background: #0c0c0e;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #36363e;
+  }
+}
+
+/* Feel like an installed app: no rubber-band page bounce or grey tap flash. */
+html,
+body {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
