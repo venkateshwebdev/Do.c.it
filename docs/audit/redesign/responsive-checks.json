@@ -1,0 +1,438 @@
+{
+  "report": [
+    {
+      "name": "Today",
+      "path": "/",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Activities",
+      "path": "/activities",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Dot calendar",
+      "path": "/calendar",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Days left",
+      "path": "/days-left",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Timeline",
+      "path": "/timeline",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Habits",
+      "path": "/habits",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Goals",
+      "path": "/goals",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Insights",
+      "path": "/insights",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Gym",
+      "path": "/fitness",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Money",
+      "path": "/money",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Focus",
+      "path": "/focus",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Journal",
+      "path": "/journal",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Games",
+      "path": "/gaming",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Trackers",
+      "path": "/trackers",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Copilot",
+      "path": "/assistant",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Settings",
+      "path": "/settings",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Customize tabs",
+      "path": "/customize-tabs",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "More",
+      "path": "/more",
+      "width": 320,
+      "issues": []
+    },
+    {
+      "name": "Today",
+      "path": "/",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Activities",
+      "path": "/activities",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Dot calendar",
+      "path": "/calendar",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Days left",
+      "path": "/days-left",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Timeline",
+      "path": "/timeline",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Habits",
+      "path": "/habits",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Goals",
+      "path": "/goals",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Insights",
+      "path": "/insights",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Gym",
+      "path": "/fitness",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Money",
+      "path": "/money",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Focus",
+      "path": "/focus",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Journal",
+      "path": "/journal",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Games",
+      "path": "/gaming",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Trackers",
+      "path": "/trackers",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Copilot",
+      "path": "/assistant",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Settings",
+      "path": "/settings",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Customize tabs",
+      "path": "/customize-tabs",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "More",
+      "path": "/more",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "name": "Today",
+      "path": "/",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Activities",
+      "path": "/activities",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Dot calendar",
+      "path": "/calendar",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Days left",
+      "path": "/days-left",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Timeline",
+      "path": "/timeline",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Habits",
+      "path": "/habits",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Goals",
+      "path": "/goals",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Insights",
+      "path": "/insights",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Gym",
+      "path": "/fitness",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Money",
+      "path": "/money",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Focus",
+      "path": "/focus",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Journal",
+      "path": "/journal",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Games",
+      "path": "/gaming",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Trackers",
+      "path": "/trackers",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Copilot",
+      "path": "/assistant",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Settings",
+      "path": "/settings",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Customize tabs",
+      "path": "/customize-tabs",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "More",
+      "path": "/more",
+      "width": 768,
+      "issues": []
+    },
+    {
+      "name": "Today",
+      "path": "/",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Activities",
+      "path": "/activities",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Dot calendar",
+      "path": "/calendar",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Days left",
+      "path": "/days-left",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Timeline",
+      "path": "/timeline",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Habits",
+      "path": "/habits",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Goals",
+      "path": "/goals",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Insights",
+      "path": "/insights",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Gym",
+      "path": "/fitness",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Money",
+      "path": "/money",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Focus",
+      "path": "/focus",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Journal",
+      "path": "/journal",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Games",
+      "path": "/gaming",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Trackers",
+      "path": "/trackers",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Copilot",
+      "path": "/assistant",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Settings",
+      "path": "/settings",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "Customize tabs",
+      "path": "/customize-tabs",
+      "width": 1280,
+      "issues": []
+    },
+    {
+      "name": "More",
+      "path": "/more",
+      "width": 1280,
+      "issues": []
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

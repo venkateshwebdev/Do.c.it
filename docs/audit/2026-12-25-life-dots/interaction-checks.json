@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Starts around today with dots only and a bounded render window",
+    "passed": true,
+    "top": 2961,
+    "height": 360,
+    "extent": 8766,
+    "blocks": 6,
+    "labels": [
+      "Life days 9505 to 10296 of 32142",
+      "Life days 10297 to 11088 of 32142",
+      "Life days 11089 to 11880 of 32142",
+      "Life days 11881 to 12672 of 32142",
+      "Life days 12673 to 13464 of 32142",
+      "Life days 13465 to 14256 of 32142"
+    ],
+    "dots": 4752,
+    "text": ""
+  },
+  {
+    "name": "Scroll to birth includes the first day",
+    "passed": true,
+    "top": 0,
+    "height": 360,
+    "extent": 8766,
+    "blocks": 4,
+    "labels": [
+      "Life days 1 to 792 of 32142",
+      "Life days 793 to 1584 of 32142",
+      "Life days 1585 to 2376 of 32142",
+      "Life days 2377 to 3168 of 32142"
+    ],
+    "dots": 3168,
+    "text": ""
+  },
+  {
+    "name": "Scroll to horizon includes every final day, with no added endpoint",
+    "passed": true,
+    "top": 8406,
+    "height": 360,
+    "extent": 8766,
+    "blocks": 4,
+    "labels": [
+      "Life days 29305 to 30096 of 32142",
+      "Life days 30097 to 30888 of 32142",
+      "Life days 30889 to 31680 of 32142",
+      "Life days 31681 to 32142 of 32142"
+    ],
+    "dots": 2838,
+    "text": ""
+  },
+  {
+    "name": "Yearly view supports birth, next, horizon, previous and current year; closing preserves dot position",
+    "passed": true
+  },
+  {
+    "name": "Dots light 320",
+    "passed": true,
+    "blocks": 5,
+    "dots": 3000,
+    "overflow": 0
+  },
+  {
+    "name": "Dots light 390",
+    "passed": true,
+    "blocks": 6,
+    "dots": 4752,
+    "overflow": 0
+  },
+  {
+    "name": "Dots light 768",
+    "passed": true,
+    "blocks": 6,
+    "dots": 10800,
+    "overflow": 0
+  },
+  {
+    "name": "Dots light 1280",
+    "passed": true,
+    "blocks": 6,
+    "dots": 15264,
+    "overflow": 0
+  },
+  {
+    "name": "Dots dark 320",
+    "passed": true,
+    "blocks": 5,
+    "dots": 3000,
+    "overflow": 0
+  },
+  {
+    "name": "Dots dark 390",
+    "passed": true,
+    "blocks": 6,
+    "dots": 4752,
+    "overflow": 0
+  },
+  {
+    "name": "Dots dark 768",
+    "passed": true,
+    "blocks": 6,
+    "dots": 10800,
+    "overflow": 0
+  },
+  {
+    "name": "Dots dark 1280",
+    "passed": true,
+    "blocks": 6,
+    "dots": 15264,
+    "overflow": 0
+  },
+  {
+    "name": "Old search terms open the renamed section; yearly action opens setup or yearly controls as appropriate",
+    "passed": true
+  },
+  {
+    "name": "App runtime errors",
+    "errors": []
+  }
+]

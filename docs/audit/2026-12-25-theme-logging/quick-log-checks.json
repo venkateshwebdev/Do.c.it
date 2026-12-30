@@ -1,0 +1,38 @@
+{
+  "checks": [
+    "Activity: validation, preset, draft retention, space, notes, save",
+    "Expense: fields, selections, save, no overflow",
+    "Income: fields, selections, save, no overflow",
+    "Water: fields, selections, save, no overflow",
+    "Sleep: fields, selections, save, no overflow",
+    "Reflection: fields, selections, save, no overflow",
+    "Gaming: fields, selections, save, no overflow",
+    "All seven log types persist correctly after reload",
+    "Responsive sheet, types and fixed Save at 320px",
+    "Responsive sheet, types and fixed Save at 390px",
+    "Responsive sheet, types and fixed Save at 768px",
+    {
+      "theme": "dark",
+      "canvas": {
+        "x": 39,
+        "y": -36,
+        "width": 312,
+        "height": 390
+      }
+    },
+    {
+      "theme": "light",
+      "canvas": {
+        "x": 39,
+        "y": -36,
+        "width": 312,
+        "height": 390
+      }
+    },
+    "Atlas switches light/dark in place and retains selected muscle/camera",
+    "Dark activity card, log form and type selector",
+    "No browser runtime exceptions"
+  ],
+  "restored": true,
+  "errors": []
+}

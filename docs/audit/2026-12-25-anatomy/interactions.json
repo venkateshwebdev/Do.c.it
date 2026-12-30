@@ -1,0 +1,14 @@
+{
+  "passed": [
+    "Shoulder turns to side",
+    "Back turns to rear",
+    "Direct mesh tap selects pectoralis",
+    "Deep spinal target opens labelled cutaway",
+    "Custom exercise preserves selected and supporting muscles",
+    "Custom exercise survives reload",
+    "Header menu opens page customization",
+    "Settings remains reachable from page menu",
+    "No browser runtime exceptions"
+  ],
+  "errors": []
+}

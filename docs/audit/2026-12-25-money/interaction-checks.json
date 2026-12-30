@@ -1,0 +1,71 @@
+[
+  {
+    "name": "Direct logging, fractional cash flow, budget validation and overspending",
+    "passed": true
+  },
+  {
+    "name": "Filters, previous month, and fresh logs return to current month with all transactions",
+    "passed": true
+  },
+  {
+    "name": "Page controls open budget; zero removes the limit without removing entries",
+    "passed": true
+  },
+  {
+    "name": "Spending breakdown and transaction detail navigation",
+    "passed": true
+  },
+  {
+    "name": "Money light 320",
+    "passed": true,
+    "overflow": 0
+  },
+  {
+    "name": "Money light 390",
+    "passed": true,
+    "overflow": 0
+  },
+  {
+    "name": "Money light 768",
+    "passed": true,
+    "overflow": 0
+  },
+  {
+    "name": "Money light 1280",
+    "passed": true,
+    "overflow": 0
+  },
+  {
+    "name": "Money dark 320",
+    "passed": true,
+    "overflow": 0
+  },
+  {
+    "name": "Money dark 390",
+    "passed": true,
+    "overflow": 0
+  },
+  {
+    "name": "Money dark 768",
+    "passed": true,
+    "overflow": 0
+  },
+  {
+    "name": "Money dark 1280",
+    "passed": true,
+    "overflow": 0
+  },
+  {
+    "name": "Pagination reveals all 25 transactions; historic month and current-month shortcut work",
+    "passed": true
+  },
+  {
+    "name": "Long title and multi-million amount remain within 320px",
+    "passed": true
+  },
+  {
+    "name": "Runtime errors",
+    "passed": true,
+    "errors": []
+  }
+]

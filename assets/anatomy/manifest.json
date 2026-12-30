@@ -1,0 +1,3815 @@
+{
+  "source": "https://github.com/Charleeh/ecorche",
+  "license": "CC-BY-SA-4.0",
+  "sourceSHA256": "9744d3dffced835961104447d23a781ad469588289ce322d84d000e0d498326c",
+  "stride": 12,
+  "originalTriangles": 984688,
+  "triangles": 531958,
+  "drawCalls": 36,
+  "meshes": [
+    {
+      "name": "Atlas",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 524
+    },
+    {
+      "name": "Axis",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 902
+    },
+    {
+      "name": "Body of sternum",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 580
+    },
+    {
+      "name": "Distal phalanx of left big toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 188
+    },
+    {
+      "name": "Distal phalanx of left fourth toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Distal phalanx of left index finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 128
+    },
+    {
+      "name": "Distal phalanx of left little finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Distal phalanx of left little toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Distal phalanx of left middle finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Distal phalanx of left ring finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 118
+    },
+    {
+      "name": "Distal phalanx of left second toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Distal phalanx of left third toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 134
+    },
+    {
+      "name": "Distal phalanx of left thumb",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 116
+    },
+    {
+      "name": "Distal phalanx of right big toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 194
+    },
+    {
+      "name": "Distal phalanx of right fourth toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Distal phalanx of right index finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Distal phalanx of right little finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 118
+    },
+    {
+      "name": "Distal phalanx of right little toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 118
+    },
+    {
+      "name": "Distal phalanx of right middle finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Distal phalanx of right ring finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 104
+    },
+    {
+      "name": "Distal phalanx of right second toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Distal phalanx of right third toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Distal phalanx of right thumb",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Eighth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 762
+    },
+    {
+      "name": "Eleventh thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 658
+    },
+    {
+      "name": "Ethmoid",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 1868
+    },
+    {
+      "name": "External ear",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 384
+    },
+    {
+      "name": "Fifth cervical vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 752
+    },
+    {
+      "name": "Fifth lumbar vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 752
+    },
+    {
+      "name": "Fifth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 624
+    },
+    {
+      "name": "First lumbar vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 768
+    },
+    {
+      "name": "First thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 540
+    },
+    {
+      "name": "Fourth cervical vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 722
+    },
+    {
+      "name": "Fourth lumbar vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 790
+    },
+    {
+      "name": "Fourth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 652
+    },
+    {
+      "name": "Frontal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 1274
+    },
+    {
+      "name": "Intervertebral disk of axis",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 428
+    },
+    {
+      "name": "Intervertebral disk of eighth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 512
+    },
+    {
+      "name": "Intervertebral disk of eleventh thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 412
+    },
+    {
+      "name": "Intervertebral disk of fifth cervical vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 272
+    },
+    {
+      "name": "Intervertebral disk of fifth lumbar vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 414
+    },
+    {
+      "name": "Intervertebral disk of fifth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 356
+    },
+    {
+      "name": "Intervertebral disk of first lumbar vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 438
+    },
+    {
+      "name": "Intervertebral disk of first thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 308
+    },
+    {
+      "name": "Intervertebral disk of fourth cervical vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 284
+    },
+    {
+      "name": "Intervertebral disk of fourth lumbar vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 428
+    },
+    {
+      "name": "Intervertebral disk of fourth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 366
+    },
+    {
+      "name": "Intervertebral disk of ninth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 412
+    },
+    {
+      "name": "Intervertebral disk of second lumbar vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 382
+    },
+    {
+      "name": "Intervertebral disk of second thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 304
+    },
+    {
+      "name": "Intervertebral disk of seventh cervical vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 262
+    },
+    {
+      "name": "Intervertebral disk of seventh thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 452
+    },
+    {
+      "name": "Intervertebral disk of sixth cervical vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 240
+    },
+    {
+      "name": "Intervertebral disk of sixth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 432
+    },
+    {
+      "name": "Intervertebral disk of tenth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 436
+    },
+    {
+      "name": "Intervertebral disk of third cervical vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 242
+    },
+    {
+      "name": "Intervertebral disk of third lumbar vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 376
+    },
+    {
+      "name": "Intervertebral disk of third thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 332
+    },
+    {
+      "name": "Left calcaneus",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 562
+    },
+    {
+      "name": "Left capitate",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 182
+    },
+    {
+      "name": "Left clavicle",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 204
+    },
+    {
+      "name": "Left cornea",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 332
+    },
+    {
+      "name": "Left cuboid bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 412
+    },
+    {
+      "name": "Left eighth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 732
+    },
+    {
+      "name": "Left eleventh rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 428
+    },
+    {
+      "name": "Left femur",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 572
+    },
+    {
+      "name": "Left fibula",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 172
+    },
+    {
+      "name": "Left fifth costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 158
+    },
+    {
+      "name": "Left fifth metacarpal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 210
+    },
+    {
+      "name": "Left fifth metatarsal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 242
+    },
+    {
+      "name": "Left fifth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 854
+    },
+    {
+      "name": "Left first costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 188
+    },
+    {
+      "name": "Left first metacarpal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 278
+    },
+    {
+      "name": "Left first metatarsal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 288
+    },
+    {
+      "name": "Left first rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 288
+    },
+    {
+      "name": "Left fourth costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 164
+    },
+    {
+      "name": "Left fourth metacarpal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 208
+    },
+    {
+      "name": "Left fourth metatarsal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 230
+    },
+    {
+      "name": "Left fourth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 778
+    },
+    {
+      "name": "Left hamate",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 192
+    },
+    {
+      "name": "Left hip bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 518
+    },
+    {
+      "name": "Left humerus",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 426
+    },
+    {
+      "name": "Left inferior nasal concha",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 200
+    },
+    {
+      "name": "Left intermediate cuneiform bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 182
+    },
+    {
+      "name": "Left lacrimal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 184
+    },
+    {
+      "name": "Left lateral cuneiform bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 256
+    },
+    {
+      "name": "Left lateral nasal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 118
+    },
+    {
+      "name": "Left lower central secondary incisor tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 166
+    },
+    {
+      "name": "Left lower first secondary molar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 414
+    },
+    {
+      "name": "Left lower first secondary premolar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 226
+    },
+    {
+      "name": "Left lower lateral secondary incisor tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 148
+    },
+    {
+      "name": "Left lower second secondary molar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 428
+    },
+    {
+      "name": "Left lower second secondary premolar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 210
+    },
+    {
+      "name": "Left lower secondary canine tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 154
+    },
+    {
+      "name": "Left lunate",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 142
+    },
+    {
+      "name": "Left major alar cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 144
+    },
+    {
+      "name": "Left maxilla",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 1084
+    },
+    {
+      "name": "Left medial cuneiform bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 382
+    },
+    {
+      "name": "Left nasal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 152
+    },
+    {
+      "name": "Left ninth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 666
+    },
+    {
+      "name": "Left palatine bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 480
+    },
+    {
+      "name": "Left parietal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 1162
+    },
+    {
+      "name": "Left patella",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 222
+    },
+    {
+      "name": "Left pisiform",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Left radius",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 114
+    },
+    {
+      "name": "Left scaphoid",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 184
+    },
+    {
+      "name": "Left scapula",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 1730
+    },
+    {
+      "name": "Left sclera",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 980
+    },
+    {
+      "name": "Left second costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 178
+    },
+    {
+      "name": "Left second metacarpal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 218
+    },
+    {
+      "name": "Left second metatarsal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 250
+    },
+    {
+      "name": "Left second rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 490
+    },
+    {
+      "name": "Left seventh costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 178
+    },
+    {
+      "name": "Left seventh rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 882
+    },
+    {
+      "name": "Left sixth costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 148
+    },
+    {
+      "name": "Left sixth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 902
+    },
+    {
+      "name": "Left talus",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 536
+    },
+    {
+      "name": "Left temporal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 734
+    },
+    {
+      "name": "Left tenth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 600
+    },
+    {
+      "name": "Left third costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 188
+    },
+    {
+      "name": "Left third metacarpal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 212
+    },
+    {
+      "name": "Left third metatarsal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 232
+    },
+    {
+      "name": "Left third rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 638
+    },
+    {
+      "name": "Left tibia",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 292
+    },
+    {
+      "name": "Left trapezium",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 174
+    },
+    {
+      "name": "Left trapezoid",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 158
+    },
+    {
+      "name": "Left twelfth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 246
+    },
+    {
+      "name": "Left ulna",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 126
+    },
+    {
+      "name": "Left upper central secondary incisor tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 194
+    },
+    {
+      "name": "Left upper first secondary molar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 474
+    },
+    {
+      "name": "Left upper first secondary premolar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 286
+    },
+    {
+      "name": "Left upper lateral secondary incisor tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 176
+    },
+    {
+      "name": "Left upper second secondary molar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 436
+    },
+    {
+      "name": "Left upper second secondary premolar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 282
+    },
+    {
+      "name": "Left upper secondary canine tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 202
+    },
+    {
+      "name": "Left zygomatic bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 318
+    },
+    {
+      "name": "Mandible",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 564
+    },
+    {
+      "name": "Manubrium",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 514
+    },
+    {
+      "name": "Middle phalanx of left fourth toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 118
+    },
+    {
+      "name": "Middle phalanx of left index finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 128
+    },
+    {
+      "name": "Middle phalanx of left little finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 118
+    },
+    {
+      "name": "Middle phalanx of left little toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 118
+    },
+    {
+      "name": "Middle phalanx of left middle finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 152
+    },
+    {
+      "name": "Middle phalanx of left ring finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 144
+    },
+    {
+      "name": "Middle phalanx of left second toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 128
+    },
+    {
+      "name": "Middle phalanx of left third toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Middle phalanx of right fourth toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 140
+    },
+    {
+      "name": "Middle phalanx of right index finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 132
+    },
+    {
+      "name": "Middle phalanx of right little finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Middle phalanx of right little toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 118
+    },
+    {
+      "name": "Middle phalanx of right middle finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 170
+    },
+    {
+      "name": "Middle phalanx of right ring finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 130
+    },
+    {
+      "name": "Middle phalanx of right second toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 126
+    },
+    {
+      "name": "Middle phalanx of right third toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Navicular bone of left foot",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 270
+    },
+    {
+      "name": "Navicular bone of right foot",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 268
+    },
+    {
+      "name": "Ninth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 720
+    },
+    {
+      "name": "Occipital bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 1094
+    },
+    {
+      "name": "Proximal phalanx of left big toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 298
+    },
+    {
+      "name": "Proximal phalanx of left fourth toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 174
+    },
+    {
+      "name": "Proximal phalanx of left index finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 202
+    },
+    {
+      "name": "Proximal phalanx of left little finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 156
+    },
+    {
+      "name": "Proximal phalanx of left little toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 166
+    },
+    {
+      "name": "Proximal phalanx of left middle finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 218
+    },
+    {
+      "name": "Proximal phalanx of left ring finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 182
+    },
+    {
+      "name": "Proximal phalanx of left second toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 170
+    },
+    {
+      "name": "Proximal phalanx of left third toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 152
+    },
+    {
+      "name": "Proximal phalanx of left thumb",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 156
+    },
+    {
+      "name": "Proximal phalanx of right big toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 260
+    },
+    {
+      "name": "Proximal phalanx of right fourth toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 174
+    },
+    {
+      "name": "Proximal phalanx of right index finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 190
+    },
+    {
+      "name": "Proximal phalanx of right little finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 152
+    },
+    {
+      "name": "Proximal phalanx of right little toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 154
+    },
+    {
+      "name": "Proximal phalanx of right middle finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 218
+    },
+    {
+      "name": "Proximal phalanx of right ring finger",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 174
+    },
+    {
+      "name": "Proximal phalanx of right second toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 160
+    },
+    {
+      "name": "Proximal phalanx of right third toe",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 166
+    },
+    {
+      "name": "Proximal phalanx of right thumb",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 176
+    },
+    {
+      "name": "Right calcaneus",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 536
+    },
+    {
+      "name": "Right capitate",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 202
+    },
+    {
+      "name": "Right clavicle",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 208
+    },
+    {
+      "name": "Right cornea",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 312
+    },
+    {
+      "name": "Right cuboid bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 382
+    },
+    {
+      "name": "Right eighth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 732
+    },
+    {
+      "name": "Right eleventh rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 428
+    },
+    {
+      "name": "Right femur",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 556
+    },
+    {
+      "name": "Right fibula",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 168
+    },
+    {
+      "name": "Right fifth costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 162
+    },
+    {
+      "name": "Right fifth metacarpal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 198
+    },
+    {
+      "name": "Right fifth metatarsal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 244
+    },
+    {
+      "name": "Right fifth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 854
+    },
+    {
+      "name": "Right first costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 206
+    },
+    {
+      "name": "Right first metacarpal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 242
+    },
+    {
+      "name": "Right first metatarsal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 292
+    },
+    {
+      "name": "Right first rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 288
+    },
+    {
+      "name": "Right fourth costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 170
+    },
+    {
+      "name": "Right fourth metacarpal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 216
+    },
+    {
+      "name": "Right fourth metatarsal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 252
+    },
+    {
+      "name": "Right fourth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 776
+    },
+    {
+      "name": "Right hamate",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 208
+    },
+    {
+      "name": "Right hip bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 560
+    },
+    {
+      "name": "Right humerus",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 436
+    },
+    {
+      "name": "Right inferior nasal concha",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 206
+    },
+    {
+      "name": "Right intermediate cuneiform bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 176
+    },
+    {
+      "name": "Right lacrimal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 200
+    },
+    {
+      "name": "Right lateral cuneiform bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 250
+    },
+    {
+      "name": "Right lateral nasal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 112
+    },
+    {
+      "name": "Right lower central secondary incisor tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 162
+    },
+    {
+      "name": "Right lower first secondary molar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 426
+    },
+    {
+      "name": "Right lower first secondary premolar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 224
+    },
+    {
+      "name": "Right lower lateral secondary incisor tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 150
+    },
+    {
+      "name": "Right lower second secondary molar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 422
+    },
+    {
+      "name": "Right lower second secondary premolar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 218
+    },
+    {
+      "name": "Right lower secondary canine tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 170
+    },
+    {
+      "name": "Right lunate",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 132
+    },
+    {
+      "name": "Right major alar cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 124
+    },
+    {
+      "name": "Right maxilla",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 1094
+    },
+    {
+      "name": "Right medial cuneiform bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 368
+    },
+    {
+      "name": "Right nasal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 150
+    },
+    {
+      "name": "Right ninth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 666
+    },
+    {
+      "name": "Right palatine bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 518
+    },
+    {
+      "name": "Right parietal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 1144
+    },
+    {
+      "name": "Right patella",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 236
+    },
+    {
+      "name": "Right pisiform",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 120
+    },
+    {
+      "name": "Right radius",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 116
+    },
+    {
+      "name": "Right scaphoid",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 178
+    },
+    {
+      "name": "Right scapula",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 1612
+    },
+    {
+      "name": "Right sclera",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 986
+    },
+    {
+      "name": "Right second costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 164
+    },
+    {
+      "name": "Right second metacarpal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 244
+    },
+    {
+      "name": "Right second metatarsal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 240
+    },
+    {
+      "name": "Right second rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 490
+    },
+    {
+      "name": "Right seventh costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 188
+    },
+    {
+      "name": "Right seventh rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 882
+    },
+    {
+      "name": "Right sixth costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 158
+    },
+    {
+      "name": "Right sixth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 900
+    },
+    {
+      "name": "Right talus",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 554
+    },
+    {
+      "name": "Right temporal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 752
+    },
+    {
+      "name": "Right tenth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 600
+    },
+    {
+      "name": "Right third costal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 180
+    },
+    {
+      "name": "Right third metacarpal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 234
+    },
+    {
+      "name": "Right third metatarsal bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 258
+    },
+    {
+      "name": "Right third rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 638
+    },
+    {
+      "name": "Right tibia",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 290
+    },
+    {
+      "name": "Right trapezium",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 170
+    },
+    {
+      "name": "Right trapezoid",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 144
+    },
+    {
+      "name": "Right twelfth rib",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 246
+    },
+    {
+      "name": "Right ulna",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 134
+    },
+    {
+      "name": "Right upper central secondary incisor tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 190
+    },
+    {
+      "name": "Right upper first secondary molar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 468
+    },
+    {
+      "name": "Right upper first secondary premolar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 256
+    },
+    {
+      "name": "Right upper lateral secondary incisor tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 174
+    },
+    {
+      "name": "Right upper second secondary molar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 416
+    },
+    {
+      "name": "Right upper second secondary premolar tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 270
+    },
+    {
+      "name": "Right upper secondary canine tooth",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 174
+    },
+    {
+      "name": "Right zygomatic bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 336
+    },
+    {
+      "name": "Sacrum",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 1130
+    },
+    {
+      "name": "Second lumbar vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 834
+    },
+    {
+      "name": "Second thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 606
+    },
+    {
+      "name": "Septal nasal cartilage",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 114
+    },
+    {
+      "name": "Seventh cervical vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 604
+    },
+    {
+      "name": "Seventh thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 712
+    },
+    {
+      "name": "Sixth cervical vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 660
+    },
+    {
+      "name": "Sixth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 638
+    },
+    {
+      "name": "Sphenoid bone",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 1074
+    },
+    {
+      "name": "Tenth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 720
+    },
+    {
+      "name": "Third cervical vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 660
+    },
+    {
+      "name": "Third lumbar vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 760
+    },
+    {
+      "name": "Third thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 572
+    },
+    {
+      "name": "Twelfth thoracic vertebra",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 728
+    },
+    {
+      "name": "Vomer",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 444
+    },
+    {
+      "name": "Xiphoid process",
+      "target": null,
+      "layer": "skeleton",
+      "triangles": 314
+    },
+    {
+      "name": "External intercostal muscle",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 8660
+    },
+    {
+      "name": "First lumbrical of left foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 68
+    },
+    {
+      "name": "First lumbrical of right foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 68
+    },
+    {
+      "name": "First plantar interosseous of left foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 112
+    },
+    {
+      "name": "First plantar interosseous of right foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 112
+    },
+    {
+      "name": "Flexor digiti minimi brevis of left foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 124
+    },
+    {
+      "name": "Flexor digiti minimi brevis of right foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 126
+    },
+    {
+      "name": "Fourth lumbrical of left foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 80
+    },
+    {
+      "name": "Fourth lumbrical of right foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 80
+    },
+    {
+      "name": "Lateral head of left flexor hallucis brevis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 218
+    },
+    {
+      "name": "Lateral head of right flexor hallucis brevis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 218
+    },
+    {
+      "name": "Left adductor brevis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 102
+    },
+    {
+      "name": "Left adductor minimus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 136
+    },
+    {
+      "name": "Left corrugator supercilii",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 182
+    },
+    {
+      "name": "Left deep part of masseter",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 436
+    },
+    {
+      "name": "Left extensor indicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 50
+    },
+    {
+      "name": "Left flexor digitorum longus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 280
+    },
+    {
+      "name": "Left flexor digitorum profundus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 336
+    },
+    {
+      "name": "Left flexor hallucis longus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 194
+    },
+    {
+      "name": "Left flexor pollicis longus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 98
+    },
+    {
+      "name": "Left gemellus inferior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 152
+    },
+    {
+      "name": "Left gemellus superior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 86
+    },
+    {
+      "name": "Left gluteus minimus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 294
+    },
+    {
+      "name": "Left iliacus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 198
+    },
+    {
+      "name": "Left iliocostalis cervicis",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 216
+    },
+    {
+      "name": "Left iliocostalis lumborum",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 1116
+    },
+    {
+      "name": "Left iliocostalis thoracis",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 588
+    },
+    {
+      "name": "Left inferior head of lateral pterygoid",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 232
+    },
+    {
+      "name": "Left internal oblique",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 880
+    },
+    {
+      "name": "Left longissimus capitis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 158
+    },
+    {
+      "name": "Left longissimus cervicis",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 198
+    },
+    {
+      "name": "Left longissimus thoracis",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 1048
+    },
+    {
+      "name": "Left medial pterygoid",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 218
+    },
+    {
+      "name": "Left multifidus cervicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 316
+    },
+    {
+      "name": "Left multifidus lumborum",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 620
+    },
+    {
+      "name": "Left multifidus thoracis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 856
+    },
+    {
+      "name": "Left obliquus capitis inferior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 178
+    },
+    {
+      "name": "Left obliquus capitis superior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 100
+    },
+    {
+      "name": "Left obturator externus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 196
+    },
+    {
+      "name": "Left obturator internus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 320
+    },
+    {
+      "name": "Left opponens pollicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 166
+    },
+    {
+      "name": "Left pectoralis minor",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 664
+    },
+    {
+      "name": "Left piriformis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 186
+    },
+    {
+      "name": "Left plantaris",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 176
+    },
+    {
+      "name": "Left popliteus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 138
+    },
+    {
+      "name": "Left pronator quadratus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 264
+    },
+    {
+      "name": "Left psoas major",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 344
+    },
+    {
+      "name": "Left quadratus femoris",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 204
+    },
+    {
+      "name": "Left quadratus lumborum",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 622
+    },
+    {
+      "name": "Left rectus capitis posterior major",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 178
+    },
+    {
+      "name": "Left rectus capitis posterior minor",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 216
+    },
+    {
+      "name": "Left rhomboid major",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 506
+    },
+    {
+      "name": "Left rhomboid minor",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 154
+    },
+    {
+      "name": "Left rotatores",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 878
+    },
+    {
+      "name": "Left scalenus anterior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 182
+    },
+    {
+      "name": "Left scalenus medius",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 286
+    },
+    {
+      "name": "Left scalenus posterior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 216
+    },
+    {
+      "name": "Left semispinalis capitis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 132
+    },
+    {
+      "name": "Left semispinalis cervicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 238
+    },
+    {
+      "name": "Left semispinalis thoracis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 358
+    },
+    {
+      "name": "Left serratus posterior inferior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 924
+    },
+    {
+      "name": "Left serratus posterior superior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 636
+    },
+    {
+      "name": "Left spinalis thoracis",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 520
+    },
+    {
+      "name": "Left splenius cervicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 440
+    },
+    {
+      "name": "Left subclavius",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 170
+    },
+    {
+      "name": "Left subscapularis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 172
+    },
+    {
+      "name": "Left superior head of lateral pterygoid",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 240
+    },
+    {
+      "name": "Left supinator",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 218
+    },
+    {
+      "name": "Left supraspinatus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 134
+    },
+    {
+      "name": "Left tibialis posterior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 348
+    },
+    {
+      "name": "Left transversus abdominis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 880
+    },
+    {
+      "name": "Left vastus intermedius",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 298
+    },
+    {
+      "name": "Medial head of left flexor hallucis brevis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 146
+    },
+    {
+      "name": "Medial head of right flexor hallucis brevis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 146
+    },
+    {
+      "name": "Oblique head of left adductor hallucis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 184
+    },
+    {
+      "name": "Oblique head of left adductor pollicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 166
+    },
+    {
+      "name": "Oblique head of right adductor hallucis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 184
+    },
+    {
+      "name": "Oblique head of right adductor pollicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 166
+    },
+    {
+      "name": "Opponens digiti minimi of left foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 74
+    },
+    {
+      "name": "Opponens digiti minimi of left hand",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 100
+    },
+    {
+      "name": "Opponens digiti minimi of right foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 74
+    },
+    {
+      "name": "Opponens digiti minimi of right hand",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 100
+    },
+    {
+      "name": "Right adductor brevis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 102
+    },
+    {
+      "name": "Right adductor minimus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 136
+    },
+    {
+      "name": "Right corrugator supercilii",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 182
+    },
+    {
+      "name": "Right deep part of masseter",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 436
+    },
+    {
+      "name": "Right extensor indicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 50
+    },
+    {
+      "name": "Right flexor digitorum longus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 280
+    },
+    {
+      "name": "Right flexor digitorum profundus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 338
+    },
+    {
+      "name": "Right flexor hallucis longus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 194
+    },
+    {
+      "name": "Right flexor pollicis longus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 98
+    },
+    {
+      "name": "Right gemellus inferior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 152
+    },
+    {
+      "name": "Right gemellus superior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 86
+    },
+    {
+      "name": "Right gluteus minimus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 294
+    },
+    {
+      "name": "Right iliacus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 198
+    },
+    {
+      "name": "Right iliocostalis cervicis",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 216
+    },
+    {
+      "name": "Right iliocostalis lumborum",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 1116
+    },
+    {
+      "name": "Right iliocostalis thoracis",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 588
+    },
+    {
+      "name": "Right inferior head of lateral pterygoid",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 232
+    },
+    {
+      "name": "Right internal oblique",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 880
+    },
+    {
+      "name": "Right longissimus capitis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 158
+    },
+    {
+      "name": "Right longissimus cervicis",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 198
+    },
+    {
+      "name": "Right longissimus thoracis",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 1046
+    },
+    {
+      "name": "Right medial pterygoid",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 218
+    },
+    {
+      "name": "Right multifidus cervicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 314
+    },
+    {
+      "name": "Right multifidus lumborum",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 620
+    },
+    {
+      "name": "Right multifidus thoracis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 854
+    },
+    {
+      "name": "Right obliquus capitis inferior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 178
+    },
+    {
+      "name": "Right obliquus capitis superior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 100
+    },
+    {
+      "name": "Right obturator externus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 196
+    },
+    {
+      "name": "Right obturator internus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 320
+    },
+    {
+      "name": "Right opponens pollicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 166
+    },
+    {
+      "name": "Right pectoralis minor",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 664
+    },
+    {
+      "name": "Right piriformis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 186
+    },
+    {
+      "name": "Right plantaris",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 176
+    },
+    {
+      "name": "Right popliteus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 138
+    },
+    {
+      "name": "Right pronator quadratus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 264
+    },
+    {
+      "name": "Right psoas major",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 344
+    },
+    {
+      "name": "Right quadratus femoris",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 202
+    },
+    {
+      "name": "Right quadratus lumborum",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 622
+    },
+    {
+      "name": "Right rectus capitis posterior major",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 178
+    },
+    {
+      "name": "Right rectus capitis posterior minor",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 216
+    },
+    {
+      "name": "Right rhomboid major",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 506
+    },
+    {
+      "name": "Right rhomboid minor",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 154
+    },
+    {
+      "name": "Right rotatores",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 878
+    },
+    {
+      "name": "Right scalenus anterior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 182
+    },
+    {
+      "name": "Right scalenus medius",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 286
+    },
+    {
+      "name": "Right scalenus posterior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 212
+    },
+    {
+      "name": "Right semispinalis capitis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 132
+    },
+    {
+      "name": "Right semispinalis cervicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 238
+    },
+    {
+      "name": "Right semispinalis thoracis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 360
+    },
+    {
+      "name": "Right serratus posterior inferior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 926
+    },
+    {
+      "name": "Right serratus posterior superior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 636
+    },
+    {
+      "name": "Right spinalis thoracis",
+      "target": "erector-spinae",
+      "layer": "deep muscles",
+      "triangles": 520
+    },
+    {
+      "name": "Right splenius cervicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 440
+    },
+    {
+      "name": "Right subclavius",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 170
+    },
+    {
+      "name": "Right subscapularis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 172
+    },
+    {
+      "name": "Right superior head of lateral pterygoid",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 240
+    },
+    {
+      "name": "Right supinator",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 216
+    },
+    {
+      "name": "Right supraspinatus",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 134
+    },
+    {
+      "name": "Right tibialis posterior",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 346
+    },
+    {
+      "name": "Right transversus abdominis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 880
+    },
+    {
+      "name": "Right vastus intermedius",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 298
+    },
+    {
+      "name": "Second lumbrical of left foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 70
+    },
+    {
+      "name": "Second lumbrical of right foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 70
+    },
+    {
+      "name": "Second plantar interosseous of left foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 104
+    },
+    {
+      "name": "Second plantar interosseous of right foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 102
+    },
+    {
+      "name": "Set of palmar interossei of left hand",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 186
+    },
+    {
+      "name": "Set of palmar interossei of right hand",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 190
+    },
+    {
+      "name": "Short head of left biceps femoris",
+      "target": "biceps-femoris",
+      "layer": "deep muscles",
+      "triangles": 120
+    },
+    {
+      "name": "Short head of right biceps femoris",
+      "target": "biceps-femoris",
+      "layer": "deep muscles",
+      "triangles": 120
+    },
+    {
+      "name": "Third lumbrical of left foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 74
+    },
+    {
+      "name": "Third lumbrical of right foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 76
+    },
+    {
+      "name": "Third plantar interosseous of left foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 118
+    },
+    {
+      "name": "Third plantar interosseous of right foot",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 124
+    },
+    {
+      "name": "Transverse head of left adductor hallucis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 202
+    },
+    {
+      "name": "Transverse head of left adductor pollicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 204
+    },
+    {
+      "name": "Transverse head of right adductor hallucis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 202
+    },
+    {
+      "name": "Transverse head of right adductor pollicis",
+      "target": null,
+      "layer": "deep muscles",
+      "triangles": 204
+    },
+    {
+      "name": "Abdominal part of left pectoralis major",
+      "target": "pec-major",
+      "layer": "superficial muscles",
+      "triangles": 680
+    },
+    {
+      "name": "Abdominal part of right pectoralis major",
+      "target": "pec-major",
+      "layer": "superficial muscles",
+      "triangles": 680
+    },
+    {
+      "name": "Abductor digiti minimi of left foot",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 546
+    },
+    {
+      "name": "Abductor digiti minimi of left hand",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 222
+    },
+    {
+      "name": "Abductor digiti minimi of right foot",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 546
+    },
+    {
+      "name": "Abductor digiti minimi of right hand",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 222
+    },
+    {
+      "name": "Acromial part of left deltoid",
+      "target": "lateral-deltoid",
+      "layer": "superficial muscles",
+      "triangles": 580
+    },
+    {
+      "name": "Acromial part of right deltoid",
+      "target": "lateral-deltoid",
+      "layer": "superficial muscles",
+      "triangles": 580
+    },
+    {
+      "name": "Ascending part of left trapezius",
+      "target": "trapezius",
+      "layer": "superficial muscles",
+      "triangles": 3428
+    },
+    {
+      "name": "Ascending part of right trapezius",
+      "target": "trapezius",
+      "layer": "superficial muscles",
+      "triangles": 3424
+    },
+    {
+      "name": "Clavicular part of left deltoid",
+      "target": "anterior-deltoid",
+      "layer": "superficial muscles",
+      "triangles": 956
+    },
+    {
+      "name": "Clavicular part of left pectoralis major",
+      "target": "pec-major",
+      "layer": "superficial muscles",
+      "triangles": 822
+    },
+    {
+      "name": "Clavicular part of right deltoid",
+      "target": "anterior-deltoid",
+      "layer": "superficial muscles",
+      "triangles": 956
+    },
+    {
+      "name": "Clavicular part of right pectoralis major",
+      "target": "pec-major",
+      "layer": "superficial muscles",
+      "triangles": 822
+    },
+    {
+      "name": "Descending part of left trapezius",
+      "target": "trapezius",
+      "layer": "superficial muscles",
+      "triangles": 2696
+    },
+    {
+      "name": "Descending part of right trapezius",
+      "target": "trapezius",
+      "layer": "superficial muscles",
+      "triangles": 2698
+    },
+    {
+      "name": "Flexor digiti minimi brevis of left hand",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 156
+    },
+    {
+      "name": "Flexor digiti minimi brevis of right hand",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 156
+    },
+    {
+      "name": "Flexor retinaculum of left wrist",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 856
+    },
+    {
+      "name": "Flexor retinaculum of right wrist",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 856
+    },
+    {
+      "name": "Humeral head of left flexor carpi ulnaris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1056
+    },
+    {
+      "name": "Humeral head of left pronator teres",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 776
+    },
+    {
+      "name": "Humeral head of right flexor carpi ulnaris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1060
+    },
+    {
+      "name": "Humeral head of right pronator teres",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 776
+    },
+    {
+      "name": "Lateral head of left gastrocnemius",
+      "target": "gastrocnemius",
+      "layer": "superficial muscles",
+      "triangles": 1282
+    },
+    {
+      "name": "Lateral head of left triceps brachii",
+      "target": "triceps-brachii",
+      "layer": "superficial muscles",
+      "triangles": 1130
+    },
+    {
+      "name": "Lateral head of right gastrocnemius",
+      "target": "gastrocnemius",
+      "layer": "superficial muscles",
+      "triangles": 1282
+    },
+    {
+      "name": "Lateral head of right triceps brachii",
+      "target": "triceps-brachii",
+      "layer": "superficial muscles",
+      "triangles": 1130
+    },
+    {
+      "name": "Left abductor hallucis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 468
+    },
+    {
+      "name": "Left abductor pollicis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 332
+    },
+    {
+      "name": "Left abductor pollicis longus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 768
+    },
+    {
+      "name": "Left adductor longus",
+      "target": "adductor-longus",
+      "layer": "superficial muscles",
+      "triangles": 1022
+    },
+    {
+      "name": "Left adductor magnus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 2228
+    },
+    {
+      "name": "Left anconeus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 564
+    },
+    {
+      "name": "Left brachialis",
+      "target": "brachialis",
+      "layer": "superficial muscles",
+      "triangles": 758
+    },
+    {
+      "name": "Left brachioradialis",
+      "target": "brachioradialis",
+      "layer": "superficial muscles",
+      "triangles": 1704
+    },
+    {
+      "name": "Left calcaneal tendon",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1380
+    },
+    {
+      "name": "Left coracobrachialis",
+      "target": "brachialis",
+      "layer": "superficial muscles",
+      "triangles": 194
+    },
+    {
+      "name": "Left depressor anguli oris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1132
+    },
+    {
+      "name": "Left depressor labii inferioris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1604
+    },
+    {
+      "name": "Left extensor carpi radialis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 820
+    },
+    {
+      "name": "Left extensor carpi radialis longus",
+      "target": "extensor-carpi-radialis",
+      "layer": "superficial muscles",
+      "triangles": 820
+    },
+    {
+      "name": "Left extensor carpi ulnaris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 720
+    },
+    {
+      "name": "Left extensor carpi ulnaris (2)",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 506
+    },
+    {
+      "name": "Left extensor digiti minimi",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 552
+    },
+    {
+      "name": "Left extensor digitorum",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1436
+    },
+    {
+      "name": "Left extensor digitorum longus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1630
+    },
+    {
+      "name": "Left extensor hallucis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 536
+    },
+    {
+      "name": "Left extensor hallucis longus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 668
+    },
+    {
+      "name": "Left extensor pollicis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 432
+    },
+    {
+      "name": "Left extensor pollicis longus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 562
+    },
+    {
+      "name": "Left external oblique",
+      "target": "external-oblique",
+      "layer": "superficial muscles",
+      "triangles": 33086
+    },
+    {
+      "name": "Left fibularis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 696
+    },
+    {
+      "name": "Left fibularis longus",
+      "target": "fibularis-longus",
+      "layer": "superficial muscles",
+      "triangles": 1328
+    },
+    {
+      "name": "Left fibularis tertius",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 598
+    },
+    {
+      "name": "Left flexor carpi radialis",
+      "target": "flexor-carpi-radialis",
+      "layer": "superficial muscles",
+      "triangles": 462
+    },
+    {
+      "name": "Left flexor digitorum brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1034
+    },
+    {
+      "name": "Left flexor digitorum superficialis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 2538
+    },
+    {
+      "name": "Left flexor digitorum superficialis (2)",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 380
+    },
+    {
+      "name": "Left flexor pollicis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 312
+    },
+    {
+      "name": "Left frontalis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 5876
+    },
+    {
+      "name": "Left gluteus maximus",
+      "target": "gluteus-maximus",
+      "layer": "superficial muscles",
+      "triangles": 1080
+    },
+    {
+      "name": "Left gluteus medius",
+      "target": "gluteus-medius",
+      "layer": "superficial muscles",
+      "triangles": 1466
+    },
+    {
+      "name": "Left gracilis",
+      "target": "gracilis",
+      "layer": "superficial muscles",
+      "triangles": 986
+    },
+    {
+      "name": "Left iliotibial tract",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 3086
+    },
+    {
+      "name": "Left infraspinatus muscle",
+      "target": "infraspinatus",
+      "layer": "superficial muscles",
+      "triangles": 386
+    },
+    {
+      "name": "Left latissimus dorsi",
+      "target": "latissimus-dorsi",
+      "layer": "superficial muscles",
+      "triangles": 6400
+    },
+    {
+      "name": "Left levator labii superioris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1038
+    },
+    {
+      "name": "Left levator scapulae",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1430
+    },
+    {
+      "name": "Left mentalis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 332
+    },
+    {
+      "name": "Left nasalis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1298
+    },
+    {
+      "name": "Left omohyoid",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 2184
+    },
+    {
+      "name": "Left orbicularis oris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 3420
+    },
+    {
+      "name": "Left orbital part of orbicularis oculi",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 4050
+    },
+    {
+      "name": "Left palmaris longus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1722
+    },
+    {
+      "name": "Left palpebral part of orbicularis oculi",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1598
+    },
+    {
+      "name": "Left pectineus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 608
+    },
+    {
+      "name": "Left posterior layer of thoracolumbar fascia",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 538
+    },
+    {
+      "name": "Left procerus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1014
+    },
+    {
+      "name": "Left rectus abdominis",
+      "target": "rectus-abdominis",
+      "layer": "superficial muscles",
+      "triangles": 6400
+    },
+    {
+      "name": "Left rectus femoris",
+      "target": "rectus-femoris",
+      "layer": "superficial muscles",
+      "triangles": 1768
+    },
+    {
+      "name": "Left risorius",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1156
+    },
+    {
+      "name": "Left sartorius",
+      "target": "sartorius",
+      "layer": "superficial muscles",
+      "triangles": 858
+    },
+    {
+      "name": "Left semimembranosus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1664
+    },
+    {
+      "name": "Left semitendinosus",
+      "target": "semitendinosus",
+      "layer": "superficial muscles",
+      "triangles": 808
+    },
+    {
+      "name": "Left serratus anterior",
+      "target": "serratus-anterior",
+      "layer": "superficial muscles",
+      "triangles": 19054
+    },
+    {
+      "name": "Left soleus",
+      "target": "soleus",
+      "layer": "superficial muscles",
+      "triangles": 1822
+    },
+    {
+      "name": "Left splenius capitis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 2344
+    },
+    {
+      "name": "Left sternocleidomastoid",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 3286
+    },
+    {
+      "name": "Left sternohyoid",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1314
+    },
+    {
+      "name": "Left sternothyroid",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1070
+    },
+    {
+      "name": "Left superficial part of masseter",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 2296
+    },
+    {
+      "name": "Left temporalis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 4904
+    },
+    {
+      "name": "Left tensor fasciae latae",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 546
+    },
+    {
+      "name": "Left teres major",
+      "target": "teres-major",
+      "layer": "superficial muscles",
+      "triangles": 462
+    },
+    {
+      "name": "Left teres minor",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 226
+    },
+    {
+      "name": "Left thyrohyoid",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 644
+    },
+    {
+      "name": "Left tibialis anterior",
+      "target": "tibialis-anterior",
+      "layer": "superficial muscles",
+      "triangles": 944
+    },
+    {
+      "name": "Left vastus lateralis",
+      "target": "vastus-lateralis",
+      "layer": "superficial muscles",
+      "triangles": 2420
+    },
+    {
+      "name": "Left vastus medialis",
+      "target": "vastus-medialis",
+      "layer": "superficial muscles",
+      "triangles": 1744
+    },
+    {
+      "name": "Left zygomaticus major",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1460
+    },
+    {
+      "name": "Left zygomaticus minor",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 822
+    },
+    {
+      "name": "Linea alba",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 704
+    },
+    {
+      "name": "Long head of left biceps brachii",
+      "target": "biceps-brachii",
+      "layer": "superficial muscles",
+      "triangles": 600
+    },
+    {
+      "name": "Long head of left biceps femoris",
+      "target": "biceps-femoris",
+      "layer": "superficial muscles",
+      "triangles": 1784
+    },
+    {
+      "name": "Long head of left triceps brachii",
+      "target": "triceps-brachii",
+      "layer": "superficial muscles",
+      "triangles": 678
+    },
+    {
+      "name": "Long head of right biceps brachii",
+      "target": "biceps-brachii",
+      "layer": "superficial muscles",
+      "triangles": 602
+    },
+    {
+      "name": "Long head of right biceps femoris",
+      "target": "biceps-femoris",
+      "layer": "superficial muscles",
+      "triangles": 1790
+    },
+    {
+      "name": "Long head of right triceps brachii",
+      "target": "triceps-brachii",
+      "layer": "superficial muscles",
+      "triangles": 678
+    },
+    {
+      "name": "Medial head of left gastrocnemius",
+      "target": "gastrocnemius",
+      "layer": "superficial muscles",
+      "triangles": 1582
+    },
+    {
+      "name": "Medial head of left triceps brachii",
+      "target": "triceps-brachii",
+      "layer": "superficial muscles",
+      "triangles": 368
+    },
+    {
+      "name": "Medial head of right gastrocnemius",
+      "target": "gastrocnemius",
+      "layer": "superficial muscles",
+      "triangles": 1578
+    },
+    {
+      "name": "Medial head of right triceps brachii",
+      "target": "triceps-brachii",
+      "layer": "superficial muscles",
+      "triangles": 368
+    },
+    {
+      "name": "Right abductor hallucis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 468
+    },
+    {
+      "name": "Right abductor pollicis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 332
+    },
+    {
+      "name": "Right abductor pollicis longus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 768
+    },
+    {
+      "name": "Right adductor longus",
+      "target": "adductor-longus",
+      "layer": "superficial muscles",
+      "triangles": 1022
+    },
+    {
+      "name": "Right adductor magnus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 2224
+    },
+    {
+      "name": "Right anconeus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 564
+    },
+    {
+      "name": "Right brachialis",
+      "target": "brachialis",
+      "layer": "superficial muscles",
+      "triangles": 758
+    },
+    {
+      "name": "Right brachioradialis",
+      "target": "brachioradialis",
+      "layer": "superficial muscles",
+      "triangles": 1690
+    },
+    {
+      "name": "Right calcaneal tendon",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1376
+    },
+    {
+      "name": "Right coracobrachialis",
+      "target": "brachialis",
+      "layer": "superficial muscles",
+      "triangles": 194
+    },
+    {
+      "name": "Right depressor anguli oris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1128
+    },
+    {
+      "name": "Right depressor labii inferioris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1606
+    },
+    {
+      "name": "Right extensor carpi radialis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 820
+    },
+    {
+      "name": "Right extensor carpi radialis longus",
+      "target": "extensor-carpi-radialis",
+      "layer": "superficial muscles",
+      "triangles": 820
+    },
+    {
+      "name": "Right extensor carpi ulnaris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 722
+    },
+    {
+      "name": "Right extensor carpi ulnaris (2)",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 504
+    },
+    {
+      "name": "Right extensor digiti minimi",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 552
+    },
+    {
+      "name": "Right extensor digitorum",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1432
+    },
+    {
+      "name": "Right extensor digitorum longus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1632
+    },
+    {
+      "name": "Right extensor hallucis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 536
+    },
+    {
+      "name": "Right extensor hallucis longus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 672
+    },
+    {
+      "name": "Right extensor pollicis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 432
+    },
+    {
+      "name": "Right extensor pollicis longus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 562
+    },
+    {
+      "name": "Right external oblique",
+      "target": "external-oblique",
+      "layer": "superficial muscles",
+      "triangles": 33122
+    },
+    {
+      "name": "Right fibularis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 694
+    },
+    {
+      "name": "Right fibularis longus",
+      "target": "fibularis-longus",
+      "layer": "superficial muscles",
+      "triangles": 1330
+    },
+    {
+      "name": "Right fibularis tertius",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 598
+    },
+    {
+      "name": "Right flexor carpi radialis",
+      "target": "flexor-carpi-radialis",
+      "layer": "superficial muscles",
+      "triangles": 462
+    },
+    {
+      "name": "Right flexor digitorum brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1032
+    },
+    {
+      "name": "Right flexor digitorum superficialis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 2536
+    },
+    {
+      "name": "Right flexor digitorum superficialis (2)",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 382
+    },
+    {
+      "name": "Right flexor pollicis brevis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 312
+    },
+    {
+      "name": "Right frontalis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 5882
+    },
+    {
+      "name": "Right gluteus maximus",
+      "target": "gluteus-maximus",
+      "layer": "superficial muscles",
+      "triangles": 1080
+    },
+    {
+      "name": "Right gluteus medius",
+      "target": "gluteus-medius",
+      "layer": "superficial muscles",
+      "triangles": 1466
+    },
+    {
+      "name": "Right gracilis",
+      "target": "gracilis",
+      "layer": "superficial muscles",
+      "triangles": 984
+    },
+    {
+      "name": "Right iliotibial tract",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 3088
+    },
+    {
+      "name": "Right infraspinatus muscle",
+      "target": "infraspinatus",
+      "layer": "superficial muscles",
+      "triangles": 386
+    },
+    {
+      "name": "Right latissimus dorsi",
+      "target": "latissimus-dorsi",
+      "layer": "superficial muscles",
+      "triangles": 6400
+    },
+    {
+      "name": "Right levator labii superioris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1038
+    },
+    {
+      "name": "Right levator scapulae",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1430
+    },
+    {
+      "name": "Right mentalis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 332
+    },
+    {
+      "name": "Right nasalis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1292
+    },
+    {
+      "name": "Right omohyoid",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 2186
+    },
+    {
+      "name": "Right orbicularis oris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 3430
+    },
+    {
+      "name": "Right orbital part of orbicularis oculi",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 4044
+    },
+    {
+      "name": "Right palmaris longus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1718
+    },
+    {
+      "name": "Right palpebral part of orbicularis oculi",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1596
+    },
+    {
+      "name": "Right pectineus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 608
+    },
+    {
+      "name": "Right posterior layer of thoracolumbar fascia",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 534
+    },
+    {
+      "name": "Right procerus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1018
+    },
+    {
+      "name": "Right rectus abdominis",
+      "target": "rectus-abdominis",
+      "layer": "superficial muscles",
+      "triangles": 6400
+    },
+    {
+      "name": "Right rectus femoris",
+      "target": "rectus-femoris",
+      "layer": "superficial muscles",
+      "triangles": 1770
+    },
+    {
+      "name": "Right risorius",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1156
+    },
+    {
+      "name": "Right sartorius",
+      "target": "sartorius",
+      "layer": "superficial muscles",
+      "triangles": 848
+    },
+    {
+      "name": "Right semimembranosus",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1664
+    },
+    {
+      "name": "Right semitendinosus",
+      "target": "semitendinosus",
+      "layer": "superficial muscles",
+      "triangles": 806
+    },
+    {
+      "name": "Right serratus anterior",
+      "target": "serratus-anterior",
+      "layer": "superficial muscles",
+      "triangles": 19056
+    },
+    {
+      "name": "Right soleus",
+      "target": "soleus",
+      "layer": "superficial muscles",
+      "triangles": 1824
+    },
+    {
+      "name": "Right splenius capitis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 2354
+    },
+    {
+      "name": "Right sternocleidomastoid",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 3276
+    },
+    {
+      "name": "Right sternohyoid",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1314
+    },
+    {
+      "name": "Right sternothyroid",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1070
+    },
+    {
+      "name": "Right superficial part of masseter",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 2298
+    },
+    {
+      "name": "Right temporalis",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 4940
+    },
+    {
+      "name": "Right tensor fasciae latae",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 546
+    },
+    {
+      "name": "Right teres major",
+      "target": "teres-major",
+      "layer": "superficial muscles",
+      "triangles": 462
+    },
+    {
+      "name": "Right teres minor",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 226
+    },
+    {
+      "name": "Right thyrohyoid",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 644
+    },
+    {
+      "name": "Right tibialis anterior",
+      "target": "tibialis-anterior",
+      "layer": "superficial muscles",
+      "triangles": 944
+    },
+    {
+      "name": "Right vastus lateralis",
+      "target": "vastus-lateralis",
+      "layer": "superficial muscles",
+      "triangles": 2422
+    },
+    {
+      "name": "Right vastus medialis",
+      "target": "vastus-medialis",
+      "layer": "superficial muscles",
+      "triangles": 1742
+    },
+    {
+      "name": "Right zygomaticus major",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1462
+    },
+    {
+      "name": "Right zygomaticus minor",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 824
+    },
+    {
+      "name": "Set of dorsal interossei of left hand",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1126
+    },
+    {
+      "name": "Set of dorsal interossei of right hand",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1126
+    },
+    {
+      "name": "Set of lumbricals of left hand",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1182
+    },
+    {
+      "name": "Set of lumbricals of right hand",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 1182
+    },
+    {
+      "name": "Short head of left biceps brachii",
+      "target": "biceps-brachii",
+      "layer": "superficial muscles",
+      "triangles": 780
+    },
+    {
+      "name": "Short head of right biceps brachii",
+      "target": "biceps-brachii",
+      "layer": "superficial muscles",
+      "triangles": 782
+    },
+    {
+      "name": "Spinal part of left deltoid",
+      "target": "posterior-deltoid",
+      "layer": "superficial muscles",
+      "triangles": 844
+    },
+    {
+      "name": "Spinal part of right deltoid",
+      "target": "posterior-deltoid",
+      "layer": "superficial muscles",
+      "triangles": 844
+    },
+    {
+      "name": "Sternocostal part of left pectoralis major",
+      "target": "pec-major",
+      "layer": "superficial muscles",
+      "triangles": 3120
+    },
+    {
+      "name": "Sternocostal part of right pectoralis major",
+      "target": "pec-major",
+      "layer": "superficial muscles",
+      "triangles": 3118
+    },
+    {
+      "name": "Transverse part of left trapezius",
+      "target": "trapezius",
+      "layer": "superficial muscles",
+      "triangles": 1828
+    },
+    {
+      "name": "Transverse part of right trapezius",
+      "target": "trapezius",
+      "layer": "superficial muscles",
+      "triangles": 1828
+    },
+    {
+      "name": "Ulnar head of left flexor carpi ulnaris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 658
+    },
+    {
+      "name": "Ulnar head of left pronator teres",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 462
+    },
+    {
+      "name": "Ulnar head of right flexor carpi ulnaris",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 656
+    },
+    {
+      "name": "Ulnar head of right pronator teres",
+      "target": null,
+      "layer": "superficial muscles",
+      "triangles": 462
+    }
+  ]
+}

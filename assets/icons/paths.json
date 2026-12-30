@@ -1,0 +1,735 @@
+{
+  "grid": [
+    {
+      "type": "rect",
+      "attrs": {
+        "x": "3",
+        "y": "3",
+        "width": "7",
+        "height": "7",
+        "rx": "1.5"
+      }
+    },
+    {
+      "type": "rect",
+      "attrs": {
+        "x": "14",
+        "y": "3",
+        "width": "7",
+        "height": "7",
+        "rx": "1.5"
+      }
+    },
+    {
+      "type": "rect",
+      "attrs": {
+        "x": "3",
+        "y": "14",
+        "width": "7",
+        "height": "7",
+        "rx": "1.5"
+      }
+    },
+    {
+      "type": "rect",
+      "attrs": {
+        "x": "14",
+        "y": "14",
+        "width": "7",
+        "height": "7",
+        "rx": "1.5"
+      }
+    }
+  ],
+  "clock": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "12",
+        "cy": "12",
+        "r": "9"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M12 7v5l3 2"
+      }
+    }
+  ],
+  "wallet": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M20 8V5a2 2 0 0 0-2-2H6a3 3 0 0 0 0 6h14v11H5a2 2 0 0 1-2-2V6M20 12h-5v5h5"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "17",
+        "cy": "14.5",
+        "r": ".5"
+      }
+    }
+  ],
+  "dumbbell": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m6 6 12 12M3 8l5-5M2 6l4-4M16 21l5-5M18 22l4-4M5 11l6-6M13 19l6-6"
+      }
+    }
+  ],
+  "briefcase": [
+    {
+      "type": "rect",
+      "attrs": {
+        "x": "3",
+        "y": "7",
+        "width": "18",
+        "height": "14",
+        "rx": "2"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a20 20 0 0 0 18 0M12 11v4"
+      }
+    }
+  ],
+  "heart": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M20.8 4.6a5.6 5.6 0 0 0-7.9 0L12 5.5l-.9-.9a5.6 5.6 0 0 0-7.9 7.9L12 21l8.8-8.5a5.6 5.6 0 0 0 0-7.9Z"
+      }
+    }
+  ],
+  "book": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M12 5c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 1Zm0 0v15"
+      }
+    }
+  ],
+  "game": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M7 7h10a4 4 0 0 1 4 3l1 7a3 3 0 0 1-5 2l-2-2H9l-2 2a3 3 0 0 1-5-2l1-7a4 4 0 0 1 4-3Z M7 10v5m-2-2h4"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "16",
+        "cy": "11",
+        "r": ".6"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "18",
+        "cy": "14",
+        "r": ".6"
+      }
+    }
+  ],
+  "sun": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "12",
+        "cy": "12",
+        "r": "4"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+      }
+    }
+  ],
+  "check": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m5 12 4 4L19 6"
+      }
+    }
+  ],
+  "check-circle": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "12",
+        "cy": "12",
+        "r": "9"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m8 12 3 3 5-6"
+      }
+    }
+  ],
+  "target": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "12",
+        "cy": "12",
+        "r": "9"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "12",
+        "cy": "12",
+        "r": "5"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "12",
+        "cy": "12",
+        "r": "1"
+      }
+    }
+  ],
+  "chart": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M3 3v18h18M7 16v-5m5 5V7m5 9v-7"
+      }
+    }
+  ],
+  "sparkles": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4L12 3ZM20 2v4m-2-2h4"
+      }
+    }
+  ],
+  "settings": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m9 3-.5 2-2 .9-1.8-.7-2 3.6 1.5 1.4v2.5L2.7 14l2 3.5 2-.6 2 1L9 20h4l.6-2.1 2-1 2 .6 2-3.5-1.5-1.3v-2.5l1.5-1.4-2-3.6-1.9.7-2-.9L13 3Z"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "11",
+        "cy": "11.5",
+        "r": "3"
+      }
+    }
+  ],
+  "plus": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M12 5v14M5 12h14"
+      }
+    }
+  ],
+  "search": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "10.5",
+        "cy": "10.5",
+        "r": "7.5"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m16 16 5 5"
+      }
+    }
+  ],
+  "arrow-right": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M4 12h16m-6-6 6 6-6 6"
+      }
+    }
+  ],
+  "arrow-up-right": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M6 18 18 6M6 6h12v12"
+      }
+    }
+  ],
+  "arrow-down": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M12 4v16m-6-6 6 6 6-6"
+      }
+    }
+  ],
+  "chevron-right": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m9 5 7 7-7 7"
+      }
+    }
+  ],
+  "chevron-left": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m15 5-7 7 7 7"
+      }
+    }
+  ],
+  "chevron-down": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m6 9 6 6 6-6"
+      }
+    }
+  ],
+  "chevron-up": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m6 15 6-6 6 6"
+      }
+    }
+  ],
+  "close": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m6 6 12 12M6 18 18 6"
+      }
+    }
+  ],
+  "play": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m8 4 12 8-12 8V4Z"
+      }
+    }
+  ],
+  "pause": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M8 5v14M16 5v14"
+      }
+    }
+  ],
+  "stop": [
+    {
+      "type": "rect",
+      "attrs": {
+        "x": "6",
+        "y": "6",
+        "width": "12",
+        "height": "12",
+        "rx": "1"
+      }
+    }
+  ],
+  "menu": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M4 6h16M4 12h16M4 18h16"
+      }
+    }
+  ],
+  "drop": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M12 2s-7 8-7 13a7 7 0 0 0 14 0c0-5-7-13-7-13Z"
+      }
+    }
+  ],
+  "moon": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"
+      }
+    }
+  ],
+  "flame": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M12 2c2 6-3 7-1 11 1-2 3-3 4-5 4 4 5 7 3 11a7 7 0 0 1-12-1C2 10 10 8 12 2Z"
+      }
+    }
+  ],
+  "smile": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "12",
+        "cy": "12",
+        "r": "9"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M8 14s1 3 4 3 4-3 4-3"
+      }
+    },
+    {
+      "type": "line",
+      "attrs": {
+        "x1": "8",
+        "y1": "8",
+        "x2": "8.01",
+        "y2": "8"
+      }
+    },
+    {
+      "type": "line",
+      "attrs": {
+        "x1": "16",
+        "y1": "8",
+        "x2": "16.01",
+        "y2": "8"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "type": "rect",
+      "attrs": {
+        "x": "3",
+        "y": "5",
+        "width": "18",
+        "height": "16",
+        "rx": "2"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M3 10h18M8 2v6M16 2v6M8 14h2m4 0h2m-8 4h2"
+      }
+    }
+  ],
+  "layers": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m12 2 10 5-10 5L2 7l10-5Zm-10 10 10 5 10-5M2 17l10 5 10-5"
+      }
+    }
+  ],
+  "lock": [
+    {
+      "type": "rect",
+      "attrs": {
+        "x": "4",
+        "y": "10",
+        "width": "16",
+        "height": "11",
+        "rx": "2"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M8 10V6a4 4 0 0 1 8 0v4M12 14v3"
+      }
+    }
+  ],
+  "download": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M12 3v12m-5-5 5 5 5-5M4 15v6h16v-6"
+      }
+    }
+  ],
+  "upload": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M12 15V3m-5 5 5-5 5 5M4 15v6h16v-6"
+      }
+    }
+  ],
+  "edit": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m14 4 6 6M4 16 17 3a2 2 0 0 1 4 4L8 20l-5 1 1-5ZM12 21h9"
+      }
+    }
+  ],
+  "trash": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"
+      }
+    }
+  ],
+  "activity": [
+    {
+      "type": "polyline",
+      "attrs": {
+        "points": "2,12 6,12 9,3 14,21 18,12 22,12"
+      }
+    }
+  ],
+  "waves": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M2 6q3-4 6 0t6 0 6 0M2 12q3-4 6 0t6 0 6 0M2 18q3-4 6 0t6 0 6 0"
+      }
+    }
+  ],
+  "more": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "4",
+        "cy": "12",
+        "r": "1"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "12",
+        "cy": "12",
+        "r": "1"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "20",
+        "cy": "12",
+        "r": "1"
+      }
+    }
+  ],
+  "sliders": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M4 7h4m4 0h8M4 17h10m4 0h2"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "10",
+        "cy": "7",
+        "r": "2"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "16",
+        "cy": "17",
+        "r": "2"
+      }
+    }
+  ],
+  "coffee": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M3 8h13v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Zm13 1h2a3 3 0 0 1 0 6h-2M6 2v2m4-2v2m4-2v2"
+      }
+    }
+  ],
+  "bell": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"
+      }
+    }
+  ],
+  "leaf": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M20 3C6 1 1 8 5 15s17 4 15-12ZM4 21 15 10"
+      }
+    }
+  ],
+  "home": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"
+      }
+    }
+  ],
+  "badminton": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M4 4 10 16h4l6-12M4 4c5-2 11-2 16 0M8 3l3 13M12 3v13M16 3l-3 13M10 16v2a2 2 0 0 0 4 0v-2"
+      }
+    }
+  ],
+  "cricket": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M10 2h3v6h1v11a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2V8h1Z",
+        "transform": "rotate(35 11.5 12)"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "19",
+        "cy": "18",
+        "r": "2.7"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M18.5 15.4c-1 1.7-1 3.5 0 5.2"
+      }
+    }
+  ],
+  "swimming": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "17",
+        "cy": "5",
+        "r": "2"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m3 11 6-6 5 3M9 5 6 3M2 15q2.5-3 5 0t5 0 5 0 5 0M2 20q2.5-3 5 0t5 0 5 0 5 0"
+      }
+    }
+  ],
+  "running": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "15",
+        "cy": "4",
+        "r": "2"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m4 10 5-3 4 2 3 4h4M13 9l-4 5 5 2-2 6M9 14l-2 4H3"
+      }
+    }
+  ],
+  "cycling": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "5",
+        "cy": "17",
+        "r": "4"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "19",
+        "cy": "17",
+        "r": "4"
+      }
+    },
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "16",
+        "cy": "3",
+        "r": "1.5"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m15 7-4-1-4 5 5 3v6M11 6l5 6h4M7 11l-2 6"
+      }
+    }
+  ],
+  "tennis": [
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M19 3c3 3 2 7-1 10s-7 4-10 1-2-7 1-10 7-4 10-1ZM8 14l-5 6 2 2 6-6M10 5l7 7M8 8l6 6M13 3l7 7M8 11l8-8M11 14l8-8"
+      }
+    }
+  ],
+  "football": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "12",
+        "cy": "12",
+        "r": "10"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "m12 7 5 4-2 6H9l-2-6 5-4ZM12 7V2M17 11l4-2M15 17l3 4M9 17l-3 4M7 11 3 9"
+      }
+    }
+  ],
+  "log": [
+    {
+      "type": "circle",
+      "attrs": {
+        "cx": "12",
+        "cy": "12",
+        "r": "11.5",
+        "fill": "#D92D3A",
+        "stroke": "none"
+      }
+    },
+    {
+      "type": "path",
+      "attrs": {
+        "d": "M12 7v10M7 12h10",
+        "stroke": "#ffffff",
+        "strokeWidth": "2.2"
+      }
+    }
+  ]
+}

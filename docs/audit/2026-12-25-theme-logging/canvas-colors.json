@@ -1,0 +1,12 @@
+[
+  {
+    "name": "theme-atlas-back-dark",
+    "pixel": [12, 12, 14, 255],
+    "expected": [12, 12, 14]
+  },
+  {
+    "name": "theme-atlas-back-light",
+    "pixel": [246, 246, 247, 255],
+    "expected": [246, 246, 247]
+  }
+]

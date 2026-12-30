@@ -1,0 +1,166 @@
+{
+  "sample": true,
+  "description": "Fictional full-year consistency example. No user data.",
+  "summaries": [
+    {
+      "section": "all",
+      "hero": "365",
+      "unit": "DAYS WITH INTENTION",
+      "metrics": [
+        {
+          "value": "780h",
+          "label": "FOCUS"
+        },
+        {
+          "value": "260",
+          "label": "WORKOUTS"
+        },
+        {
+          "value": "1460",
+          "label": "HABIT CHECK-INS"
+        }
+      ],
+      "days": 365
+    },
+    {
+      "section": "gym",
+      "hero": "260",
+      "unit": "WORKOUTS IN THE BOOKS",
+      "metrics": [
+        {
+          "value": "3,120",
+          "label": "SETS COMPLETE"
+        },
+        {
+          "value": "1.6m",
+          "label": "KG LIFTED"
+        },
+        {
+          "value": "260h",
+          "label": "TRAINING TIME"
+        }
+      ],
+      "days": 365
+    },
+    {
+      "section": "focus",
+      "hero": "780h",
+      "unit": "OF FOCUSED TIME",
+      "metrics": [
+        {
+          "value": "260",
+          "label": "SESSIONS"
+        },
+        {
+          "value": "260",
+          "label": "FOCUS DAYS"
+        },
+        {
+          "value": "3d",
+          "label": "BEST RUN"
+        }
+      ],
+      "days": 365
+    },
+    {
+      "section": "habits",
+      "hero": "1,460",
+      "unit": "HABIT CHECK-INS",
+      "metrics": [
+        {
+          "value": "365",
+          "label": "DAYS SHOWED UP"
+        },
+        {
+          "value": "365d",
+          "label": "BEST RUN"
+        },
+        {
+          "value": "4",
+          "label": "HABITS PRACTISED"
+        }
+      ],
+      "days": 365
+    },
+    {
+      "section": "gaming",
+      "hero": "52",
+      "unit": "SESSIONS PLAYED",
+      "metrics": [
+        {
+          "value": "78h",
+          "label": "PLAYTIME"
+        },
+        {
+          "value": "35",
+          "label": "WINS"
+        },
+        {
+          "value": "67%",
+          "label": "WIN RATE"
+        }
+      ],
+      "days": 365
+    },
+    {
+      "section": "activities",
+      "hero": "312",
+      "unit": "SESSIONS DOCUMENTED",
+      "metrics": [
+        {
+          "value": "312h",
+          "label": "TIME LOGGED"
+        },
+        {
+          "value": "260",
+          "label": "ACTIVE DAYS"
+        },
+        {
+          "value": "3d",
+          "label": "BEST RUN"
+        }
+      ],
+      "days": 365
+    },
+    {
+      "section": "calendar",
+      "hero": "365",
+      "unit": "DAYS FULLY COMPLETE",
+      "metrics": [
+        {
+          "value": "365",
+          "label": "DAYS WITH PLANS"
+        },
+        {
+          "value": "100%",
+          "label": "COMPLETION"
+        },
+        {
+          "value": "365d",
+          "label": "BEST RUN"
+        }
+      ],
+      "days": 365
+    },
+    {
+      "section": "tracker:running",
+      "hero": "52",
+      "unit": "SESSIONS DOCUMENTED",
+      "metrics": [
+        {
+          "value": "52h",
+          "label": "TIME LOGGED"
+        },
+        {
+          "value": "52",
+          "label": "ACTIVE DAYS"
+        },
+        {
+          "value": "1d",
+          "label": "BEST RUN"
+        }
+      ],
+      "days": 365
+    }
+  ]
+}

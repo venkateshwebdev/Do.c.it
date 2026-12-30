@@ -1,42 +1,126 @@
 {
   "expo": {
     "name": "Doc.it",
-    "slug": "Doc.it",
+    "slug": "Docit",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/docit-icon.png",
     "scheme": "docit",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/images/docit-icon.png",
+      "bundleIdentifier": "com.venkateshu.docit"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "backgroundColor": "#D92D3A",
+        "foregroundImage": "./assets/images/docit-mark.png",
+        "monochromeImage": "./assets/images/docit-mark.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.venkateshu.docit"
     },
     "web": {
       "output": "server",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/docit-favicon.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "backgroundColor": "#D92D3A",
+          "image": "./assets/images/docit-mark.png",
+          "imageWidth": 160,
+          "dark": {
+            "backgroundColor": "#0C0C0E"
+          }
+        }
+      ],
+      "expo-sqlite",
+      "expo-sharing",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Use Face ID to unlock the private sections you choose in Doc.it."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#D92D3A"
+        }
+      ],
+      [
+        "expo-widgets",
+        {
+          "enableAndroid": true,
+          "enablePushNotifications": false,
+          "widgets": [
+            {
+              "name": "DocitToday",
+              "displayName": "Doc.it \u00b7 Today",
+              "description": "Your daily intentions, at a glance.",
+              "ios": {
+                "supportedFamilies": ["systemSmall", "systemMedium"],
+                "initialLayout": "src/widgets/cards.ios.tsx"
+              },
+              "android": {
+                "targetCellWidth": 3,
+                "targetCellHeight": 2,
+                "initialLayout": "src/widgets/cards.android.tsx"
+              }
+            },
+            {
+              "name": "DocitFocus",
+              "displayName": "Doc.it \u00b7 Focus",
+              "description": "Time you made for what matters.",
+              "ios": {
+                "supportedFamilies": ["systemSmall", "systemMedium"],
+                "initialLayout": "src/widgets/cards.ios.tsx"
+              },
+              "android": {
+                "targetCellWidth": 3,
+                "targetCellHeight": 2,
+                "initialLayout": "src/widgets/cards.android.tsx"
+              }
+            },
+            {
+              "name": "DocitMilestone",
+              "displayName": "Doc.it \u00b7 Next milestone",
+              "description": "A little perspective on what is next.",
+              "ios": {
+                "supportedFamilies": ["systemSmall", "systemMedium"],
+                "initialLayout": "src/widgets/cards.ios.tsx"
+              },
+              "android": {
+                "targetCellWidth": 3,
+                "targetCellHeight": 2,
+                "initialLayout": "src/widgets/cards.android.tsx"
+              }
+            }
+          ]
         }
       ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "cebae84d-5483-433d-8fb8-5c841576e90f"
+      }
+    },
+    "owner": "venkateshu",
+    "description": "Do it. Document it. A personal space for habits, money, training, focus, and everything in between.",
+    "backgroundColor": "#F7F7F8",
+    "primaryColor": "#D92D3A"
   }
 }

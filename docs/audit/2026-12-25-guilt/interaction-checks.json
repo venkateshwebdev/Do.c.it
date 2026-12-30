@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "Today direct customization, Hall visibility toggle and entry",
+    "Rival validation, local save, ranking, gap and brutal roast",
+    "Edit existing rival result",
+    "Other date windows excluded from ranking",
+    "Roast levels: dry, off, brutal + swearing",
+    "Metric selection and action navigate to focus",
+    "Gym action opens workout setup",
+    "Custom activity arena and log-session action",
+    "Rival and preferences survive reload",
+    "Today, Hall, editor and settings fit 320px",
+    "Today, Hall, editor and settings fit 390px",
+    "Today, Hall, editor and settings fit 768px",
+    "Today, Hall, editor and settings fit 1280px",
+    "Dark theme checked",
+    "Rival removal",
+    "No browser exceptions",
+    "Real Work logs update Hall from behind to ahead without reload",
+    "Long rival name and compact comparison at 320px",
+    "Hall pinning and navigation; center Log preserved"
+  ],
+  "errors": [],
+  "restored": true
+}
