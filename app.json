@@ -21,7 +21,7 @@
       "package": "com.venkateshu.docit"
     },
     "web": {
-      "output": "server",
+      "output": "static",
       "favicon": "./assets/images/docit-favicon.png"
     },
     "plugins": [
